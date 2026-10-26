@@ -2,13 +2,13 @@
    {
     "type": "Email",
     "icon": "fas fa-envelope",
-    "url": "mailto:hi@belly.icu",
+    "url": "mailto:bellyicu@gmail.com",
     "hoverColor": "#e78b0a"
  },   
    {
     "type": "Telegram",
     "icon": "fab fa-telegram",
-    "url": "https://t.me/To_Belly",
+    "url": "https://t.me/bellyicu",
     "hoverColor": "#0088CC"
   }, 
   {
