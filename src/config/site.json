@@ -1,32 +1,12 @@
 [
   {
-    "name": "博客",
-    "url": "https://Blog.Belly.icu",
-    "icon": "fa fa-blog"
-  },  
-  {
-    "name": "机房",
+    "name": "个人机房",
     "url": "https://server.Belly.icu",
     "icon": "fa fa-server"
   },  
   {
-    "name": "作品",
+    "name": "摄影记录",
     "url": "https://Photo.Belly.icu",
     "icon": "fa fa-camera-retro"
-  },
-  {
-    "name": "云盘",
-    "url": "https://Drive.Belly.icu",
-    "icon": "fa fa-cloud "
-  },  
-  {
-    "name": "订阅",
-    "url": "https://sub.belly.icu/login",
-    "icon": "fa fa-rss"
-  },
-  {
-    "name": "图床",
-    "url": "https://pic.Belly.icu",
-    "icon": "fa fa-image"
   }
 ]
