@@ -1,12 +1,17 @@
 [
   {
-    "name": "个人机房",
+    "name": "机房",
     "url": "https://server.Belly.icu",
     "icon": "fa fa-server"
   },  
   {
-    "name": "摄影记录",
-    "url": "https://Photo.Belly.icu",
+    "name": "摄影",
+    "url": "https://photo.Belly.icu",
     "icon": "fa fa-camera-retro"
+  },
+  {
+    "name": "商店",
+    "url": "https://store.Belly.icu",
+    "icon": "fa fa-shopping-bag"
   }
 ]
